@@ -1,0 +1,4 @@
+article_id,annotator_id,neutrality_score,meaning_preservation_score,fluency_score,overall_quality,comments,timestamp
+example_001,annotator_1,4,5,4,4.33,Good rewrite — one borderline adjective remains,2024-01-15 10:30
+example_002,annotator_1,3,4,5,4.00,Some loaded framing remains in paragraph 2,2024-01-15 10:45
+example_003,annotator_2,5,5,5,5.00,Excellent neutral rewrite,2024-01-15 11:00

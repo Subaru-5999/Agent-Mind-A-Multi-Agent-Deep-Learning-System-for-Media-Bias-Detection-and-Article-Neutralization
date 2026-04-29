@@ -1,0 +1,12 @@
+{
+  "name":          "no_debate",
+  "description":   "Ablation — multi-agent without debate module",
+  "model":         "llama3.1:8b",
+  "debate_rounds": 0,
+  "retrieval":     true,
+  "agents":        ["bias", "evidence", "framing"],
+  "use_debate":    false,
+  "use_verifier":  true,
+  "use_rewrite":   true,
+  "expected_accuracy": 0.83
+}

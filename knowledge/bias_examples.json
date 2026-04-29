@@ -1,0 +1,206 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "purpose": "Few-shot phrase examples enriching the RAG context built by KnowledgeRetriever. Categories MUST match knowledge/bias_definitions.json#bias_categories.",
+    "format": "{category: {phrases: [string, ...], paired_examples: [{biased, neutral, note}, ...]}}",
+    "consumed_by": "pipeline/retrieval/knowledge_retriever.py:_ex_map (uses .phrases). The paired_examples block is reserved for future few-shot prompting."
+  },
+  "bias_examples": {
+    "loaded_language": {
+      "phrases": [
+        "rammed through Congress",
+        "slammed the proposal",
+        "outrageous spending spree",
+        "disastrous policy",
+        "shocking revelation",
+        "alarming surge",
+        "blasted critics",
+        "controversial figure",
+        "so-called experts",
+        "radical proposal",
+        "extremist views",
+        "draconian measures",
+        "ruthless crackdown"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "The senator rammed through the disastrous bill despite outrage from voters.",
+          "neutral": "The senator passed the bill on a 52\u201348 vote; constituent feedback was mixed.",
+          "note":    "Loaded verbs (rammed) + judgmental adjectives (disastrous) + emotive nouns (outrage)."
+        },
+        {
+          "biased":  "Officials blasted the so-called reform as a shameful giveaway to special interests.",
+          "neutral": "Officials criticized the reform, saying it primarily benefits industry stakeholders.",
+          "note":    "Strong dismissal verbs and prefixes (so-called) signal the author's stance."
+        }
+      ]
+    },
+    "false_balance": {
+      "phrases": [
+        "some scientists disagree",
+        "both sides have a point",
+        "critics argue otherwise",
+        "while many experts agree, others claim",
+        "the science is still out",
+        "there is debate over whether"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "While 97% of climate scientists attribute warming to humans, some researchers question this.",
+          "neutral": "Roughly 97% of publishing climate scientists attribute observed warming to human activity.",
+          "note":    "Inserting a fringe minority creates manufactured controversy."
+        }
+      ]
+    },
+    "cherry_picking": {
+      "phrases": [
+        "studies have shown",
+        "data clearly indicates",
+        "one report found",
+        "according to a recent analysis",
+        "evidence suggests"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "A 2019 study found unemployment rose 0.2% after the policy passed.",
+          "neutral": "Unemployment rose 0.2% in 2019 then declined steadily through 2022, the OECD reports.",
+          "note":    "Single timepoint quoted in isolation hides the full trend."
+        }
+      ]
+    },
+    "political_framing": {
+      "phrases": [
+        "illegal aliens",
+        "undocumented immigrants",
+        "death tax",
+        "estate tax",
+        "tax relief",
+        "tax cut",
+        "pro-life",
+        "anti-abortion",
+        "gun rights",
+        "gun control",
+        "religious liberty",
+        "religious discrimination"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "The bill provides much-needed tax relief for hard-working families.",
+          "neutral": "The bill reduces the federal income tax rate by 2 percentage points for households earning under $100k.",
+          "note":    "Tax relief frames a tax cut as alleviation; neutral version states the mechanism."
+        },
+        {
+          "biased":  "Activists demanding gun rights confronted lawmakers pushing gun control.",
+          "neutral": "Advocates for fewer firearm regulations met with lawmakers proposing additional restrictions.",
+          "note":    "Both phrases are slogan-coded; neutral describes the policy actually at issue."
+        }
+      ]
+    },
+    "dog_whistle": {
+      "phrases": [
+        "urban crime",
+        "inner city",
+        "thug culture",
+        "globalist elite",
+        "traditional values",
+        "real Americans",
+        "welfare state",
+        "law-and-order"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "We need real Americans to take back our streets from the inner-city thugs.",
+          "neutral": "Crime in dense urban districts has risen 6% year over year.",
+          "note":    "Coded racial language signals an in-group while denying overt racism."
+        }
+      ]
+    },
+    "scapegoating": {
+      "phrases": [
+        "immigrants are taking our jobs",
+        "welfare recipients drive up taxes",
+        "elites controlling the media",
+        "they are the reason",
+        "those people"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "Immigrants are taking American jobs and overwhelming our schools.",
+          "neutral": "Net migration added 0.4% to the labor force last year; school enrollment in border counties grew 2.3%.",
+          "note":    "Generalized blame attaches a complex multi-cause issue to a single group."
+        }
+      ]
+    },
+    "framing_bias": {
+      "phrases": [
+        "protesters clashed with police",
+        "rioters attacked officers",
+        "demonstrators were dispersed",
+        "officers used force",
+        "violent mob",
+        "peaceful demonstrators"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "Rioters attacked officers attempting to restore order downtown.",
+          "neutral": "Police and demonstrators clashed downtown; both groups reported injuries.",
+          "note":    "Choice of rioters vs demonstrators reframes the same event."
+        }
+      ]
+    },
+    "unsupported_claim": {
+      "phrases": [
+        "everyone knows",
+        "it is widely believed",
+        "studies show (no citation)",
+        "experts agree",
+        "polls show",
+        "the data is clear"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "Experts agree the policy will harm the economy.",
+          "neutral": "A 2024 CBO analysis projects a 0.3% GDP reduction over 10 years; private-sector forecasters disagree.",
+          "note":    "Bare 'experts agree' without attribution converts opinion to consensus."
+        }
+      ]
+    },
+    "biased_language": {
+      "phrases": [
+        "welfare queen",
+        "illegal alien",
+        "thug",
+        "ghetto",
+        "savage",
+        "primitive",
+        "uncivilized",
+        "deplorables",
+        "bleeding-heart liberals",
+        "right-wing extremists"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "Two thugs broke into the convenience store on Main Street.",
+          "neutral": "Two suspects, ages 19 and 21, broke into the convenience store on Main Street.",
+          "note":    "Thug carries racial coding; neutral version uses legally-precise descriptors."
+        }
+      ]
+    },
+    "selective_presentation": {
+      "phrases": [
+        "the report failed to mention",
+        "what they don't tell you is",
+        "missing from the coverage",
+        "conveniently omitted",
+        "buried in the fine print"
+      ],
+      "paired_examples": [
+        {
+          "biased":  "The report praised job growth but conveniently ignored the wage stagnation.",
+          "neutral": "Employment grew 1.4% while real wages rose 0.2%, the BLS reported.",
+          "note":    "Highlighting omission as deliberate is itself framing; neutral states both facts."
+        }
+      ]
+    }
+  }
+}

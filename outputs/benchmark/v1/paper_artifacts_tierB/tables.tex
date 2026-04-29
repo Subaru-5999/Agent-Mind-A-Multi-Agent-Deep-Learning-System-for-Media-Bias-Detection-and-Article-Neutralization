@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Main classification results on the MBIB N=200 benchmark split. 95\% bootstrap confidence intervals are shown in brackets.}
+\label{tab:main}
+\begin{tabular}{lrlrrl}
+\hline
+System & N & Acc [95\% CI] & P & R & F1 [95\% CI] \\
+\hline
+\textbf{mapbd\_v5\_bt40} & 200 & 0.630 [0.560, 0.695] & 0.593 & 0.830 & 0.692 [0.615, 0.754] \\
+mapbd\_v5\_lex40 & 200 & 0.630 [0.560, 0.695] & 0.593 & 0.830 & 0.692 [0.615, 0.754] \\
+mapbd\_v5\_combined40 & 200 & 0.615 [0.545, 0.680] & 0.580 & 0.830 & 0.683 [0.611, 0.747] \\
+majority & 200 & 0.500 [0.430, 0.570] & 0.500 & 1.000 & 0.667 [0.601, 0.726] \\
+mapbd\_v5\_learned\_loo\_tierA & 200 & 0.575 [0.510, 0.645] & 0.554 & 0.770 & 0.644 [0.573, 0.712] \\
+mapbd\_v5\_learned\_loo & 200 & 0.575 [0.505, 0.645] & 0.555 & 0.760 & 0.641 [0.565, 0.710] \\
+mapbd\_v5\_combined35\_tierA & 200 & 0.590 [0.520, 0.655] & 0.575 & 0.690 & 0.627 [0.548, 0.696] \\
+mapbd\_v5 & 200 & 0.570 [0.500, 0.635] & 0.571 & 0.560 & 0.566 [0.479, 0.644] \\
+random & 200 & 0.525 [0.455, 0.595] & 0.529 & 0.460 & 0.492 [0.398, 0.576] \\
+\hline
+\end{tabular}
+\end{table}

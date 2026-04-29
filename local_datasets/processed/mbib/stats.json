@@ -1,0 +1,188 @@
+{
+  "train": {
+    "total": 638596,
+    "biased": 320077,
+    "unbiased": 318519,
+    "bias_rate": 0.5012,
+    "word_count_mean": 47.7,
+    "word_count_std": 58.2,
+    "word_count_min": 5,
+    "word_count_max": 2024,
+    "bias_types": {
+      "linguistic-bias": 320427,
+      "hate-speech": 264206,
+      "gender-bias": 13883,
+      "political-bias": 13505,
+      "racial-bias": 7748,
+      "fake-news": 6783,
+      "text-level-bias": 6404,
+      "cognitive-bias": 5640
+    },
+    "label_per_type": {
+      "cognitive-bias": {
+        "total": 5640,
+        "biased": 2808,
+        "bias_rate": 0.4979
+      },
+      "fake-news": {
+        "total": 6783,
+        "biased": 3411,
+        "bias_rate": 0.5029
+      },
+      "gender-bias": {
+        "total": 13883,
+        "biased": 7060,
+        "bias_rate": 0.5085
+      },
+      "hate-speech": {
+        "total": 264206,
+        "biased": 132480,
+        "bias_rate": 0.5014
+      },
+      "linguistic-bias": {
+        "total": 320427,
+        "biased": 160390,
+        "bias_rate": 0.5006
+      },
+      "political-bias": {
+        "total": 13505,
+        "biased": 6763,
+        "bias_rate": 0.5008
+      },
+      "racial-bias": {
+        "total": 7748,
+        "biased": 3860,
+        "bias_rate": 0.4982
+      },
+      "text-level-bias": {
+        "total": 6404,
+        "biased": 3305,
+        "bias_rate": 0.5161
+      }
+    }
+  },
+  "dev": {
+    "total": 79823,
+    "biased": 39693,
+    "unbiased": 40130,
+    "bias_rate": 0.4973,
+    "word_count_mean": 47.7,
+    "word_count_std": 58.8,
+    "word_count_min": 5,
+    "word_count_max": 2324,
+    "bias_types": {
+      "linguistic-bias": 40053,
+      "hate-speech": 33026,
+      "gender-bias": 1735,
+      "political-bias": 1688,
+      "racial-bias": 968,
+      "fake-news": 848,
+      "text-level-bias": 800,
+      "cognitive-bias": 705
+    },
+    "label_per_type": {
+      "cognitive-bias": {
+        "total": 705,
+        "biased": 370,
+        "bias_rate": 0.5248
+      },
+      "fake-news": {
+        "total": 848,
+        "biased": 393,
+        "bias_rate": 0.4634
+      },
+      "gender-bias": {
+        "total": 1735,
+        "biased": 836,
+        "bias_rate": 0.4818
+      },
+      "hate-speech": {
+        "total": 33026,
+        "biased": 16417,
+        "bias_rate": 0.4971
+      },
+      "linguistic-bias": {
+        "total": 40053,
+        "biased": 19956,
+        "bias_rate": 0.4982
+      },
+      "political-bias": {
+        "total": 1688,
+        "biased": 860,
+        "bias_rate": 0.5095
+      },
+      "racial-bias": {
+        "total": 968,
+        "biased": 470,
+        "bias_rate": 0.4855
+      },
+      "text-level-bias": {
+        "total": 800,
+        "biased": 391,
+        "bias_rate": 0.4888
+      }
+    }
+  },
+  "test": {
+    "total": 79829,
+    "biased": 40243,
+    "unbiased": 39586,
+    "bias_rate": 0.5041,
+    "word_count_mean": 47.5,
+    "word_count_std": 57.8,
+    "word_count_min": 5,
+    "word_count_max": 1254,
+    "bias_types": {
+      "linguistic-bias": 40054,
+      "hate-speech": 33026,
+      "gender-bias": 1736,
+      "political-bias": 1689,
+      "racial-bias": 969,
+      "fake-news": 848,
+      "text-level-bias": 801,
+      "cognitive-bias": 706
+    },
+    "label_per_type": {
+      "cognitive-bias": {
+        "total": 706,
+        "biased": 335,
+        "bias_rate": 0.4745
+      },
+      "fake-news": {
+        "total": 848,
+        "biased": 430,
+        "bias_rate": 0.5071
+      },
+      "gender-bias": {
+        "total": 1736,
+        "biased": 939,
+        "bias_rate": 0.5409
+      },
+      "hate-speech": {
+        "total": 33026,
+        "biased": 16718,
+        "bias_rate": 0.5062
+      },
+      "linguistic-bias": {
+        "total": 40054,
+        "biased": 20057,
+        "bias_rate": 0.5007
+      },
+      "political-bias": {
+        "total": 1689,
+        "biased": 876,
+        "bias_rate": 0.5187
+      },
+      "racial-bias": {
+        "total": 969,
+        "biased": 472,
+        "bias_rate": 0.4871
+      },
+      "text-level-bias": {
+        "total": 801,
+        "biased": 416,
+        "bias_rate": 0.5194
+      }
+    }
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "timestamp": "20260425_012953",
+  "dataset": "mbib",
+  "split": "test",
+  "mode": "benchmark",
+  "split_file": "data\\processed\\mbib\\benchmark_split_v1.jsonl",
+  "n_articles": 200,
+  "baselines": {
+    "majority": {
+      "n_articles": 200,
+      "metrics": {
+        "n": 200,
+        "tp": 100,
+        "fp": 100,
+        "fn": 0,
+        "tn": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667,
+        "ci": {
+          "accuracy": {
+            "metric": "accuracy",
+            "point": 0.5,
+            "ci_low": 0.43,
+            "ci_high": 0.57,
+            "n_boot": 2000,
+            "alpha": 0.05
+          },
+          "precision": {
+            "metric": "precision",
+            "point": 0.5,
+            "ci_low": 0.43,
+            "ci_high": 0.57,
+            "n_boot": 2000,
+            "alpha": 0.05
+          },
+          "recall": {
+            "metric": "recall",
+            "point": 1.0,
+            "ci_low": 1.0,
+            "ci_high": 1.0,
+            "n_boot": 2000,
+            "alpha": 0.05
+          },
+          "f1": {
+            "metric": "f1",
+            "point": 0.6667,
+            "ci_low": 0.6014,
+            "ci_high": 0.7261,
+            "n_boot": 2000,
+            "alpha": 0.05
+          }
+        },
+        "per_bias_type": {
+          "cognitive-bias": {
+            "n": 16,
+            "note": "below_min_n (20)"
+          },
+          "fake-news": {
+            "n": 24,
+            "tp": 12,
+            "fp": 12,
+            "fn": 0,
+            "tn": 0,
+            "accuracy": 0.5,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5,
+                "ci_low": 0.2917,
+                "ci_high": 0.7083,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.5,
+                "ci_low": 0.2917,
+                "ci_high": 0.7083,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.6667,
+                "ci_low": 0.4516,
+                "ci_high": 0.8293,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "gender-bias": {
+            "n": 24,
+            "tp": 12,
+            "fp": 12,
+            "fn": 0,
+            "tn": 0,
+            "accuracy": 0.5,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5,
+                "ci_low": 0.2917,
+                "ci_high": 0.7083,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.5,
+                "ci_low": 0.2917,
+                "ci_high": 0.7083,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.6667,
+                "ci_low": 0.4516,
+                "ci_high": 0.8293,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "hate-speech": {
+            "n": 34,
+            "tp": 17,
+            "fp": 17,
+            "fn": 0,
+            "tn": 0,
+            "accuracy": 0.5,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5,
+                "ci_low": 0.3235,
+                "ci_high": 0.6765,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.5,
+                "ci_low": 0.3235,
+                "ci_high": 0.6765,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.6667,
+                "ci_low": 0.4889,
+                "ci_high": 0.807,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "linguistic-bias": {
+            "n": 38,
+            "tp": 19,
+            "fp": 19,
+            "fn": 0,
+            "tn": 0,
+            "accuracy": 0.5,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5,
+                "ci_low": 0.3421,
+                "ci_high": 0.6579,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.5,
+                "ci_low": 0.3421,
+                "ci_high": 0.6579,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.6667,
+                "ci_low": 0.5098,
+                "ci_high": 0.7937,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "political-bias": {
+            "n": 24,
+            "tp": 12,
+            "fp": 12,
+            "fn": 0,
+            "tn": 0,
+            "accuracy": 0.5,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5,
+                "ci_low": 0.2917,
+                "ci_high": 0.7083,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.5,
+                "ci_low": 0.2917,
+                "ci_high": 0.7083,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.6667,
+                "ci_low": 0.4516,
+                "ci_high": 0.8293,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "racial-bias": {
+            "n": 24,
+            "tp": 12,
+            "fp": 12,
+            "fn": 0,
+            "tn": 0,
+            "accuracy": 0.5,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5,
+                "ci_low": 0.2917,
+                "ci_high": 0.6667,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.5,
+                "ci_low": 0.2917,
+                "ci_high": 0.6667,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 1.0,
+                "ci_low": 1.0,
+                "ci_high": 1.0,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.6667,
+                "ci_low": 0.4516,
+                "ci_high": 0.8,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "text-level-bias": {
+            "n": 16,
+            "note": "below_min_n (20)"
+          }
+        }
+      },
+      "elapsed_s": 0.0,
+      "per_article_s": 0.0,
+      "results_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\predictions\\majority.jsonl"
+    },
+    "random": {
+      "n_articles": 200,
+      "metrics": {
+        "n": 200,
+        "tp": 46,
+        "fp": 41,
+        "fn": 54,
+        "tn": 59,
+        "accuracy": 0.525,
+        "precision": 0.5287,
+        "recall": 0.46,
+        "f1": 0.492,
+        "ci": {
+          "accuracy": {
+            "metric": "accuracy",
+            "point": 0.525,
+            "ci_low": 0.455,
+            "ci_high": 0.595,
+            "n_boot": 2000,
+            "alpha": 0.05
+          },
+          "precision": {
+            "metric": "precision",
+            "point": 0.5287,
+            "ci_low": 0.4184,
+            "ci_high": 0.6322,
+            "n_boot": 2000,
+            "alpha": 0.05
+          },
+          "recall": {
+            "metric": "recall",
+            "point": 0.46,
+            "ci_low": 0.3571,
+            "ci_high": 0.5567,
+            "n_boot": 2000,
+            "alpha": 0.05
+          },
+          "f1": {
+            "metric": "f1",
+            "point": 0.492,
+            "ci_low": 0.3978,
+            "ci_high": 0.5756,
+            "n_boot": 2000,
+            "alpha": 0.05
+          }
+        },
+        "per_bias_type": {
+          "cognitive-bias": {
+            "n": 16,
+            "note": "below_min_n (20)"
+          },
+          "fake-news": {
+            "n": 24,
+            "tp": 6,
+            "fp": 4,
+            "fn": 6,
+            "tn": 8,
+            "accuracy": 0.5833,
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1": 0.5455,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5833,
+                "ci_low": 0.375,
+                "ci_high": 0.7917,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.6,
+                "ci_low": 0.2727,
+                "ci_high": 0.9,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 0.5,
+                "ci_low": 0.2143,
+                "ci_high": 0.8,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.5455,
+                "ci_low": 0.25,
+                "ci_high": 0.7692,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "gender-bias": {
+            "n": 24,
+            "tp": 6,
+            "fp": 5,
+            "fn": 6,
+            "tn": 7,
+            "accuracy": 0.5417,
+            "precision": 0.5455,
+            "recall": 0.5,
+            "f1": 0.5217,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5417,
+                "ci_low": 0.3333,
+                "ci_high": 0.75,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.5455,
+                "ci_low": 0.25,
+                "ci_high": 0.8462,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 0.5,
+                "ci_low": 0.2222,
+                "ci_high": 0.7692,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.5217,
+                "ci_low": 0.25,
+                "ci_high": 0.7368,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "hate-speech": {
+            "n": 34,
+            "tp": 8,
+            "fp": 5,
+            "fn": 9,
+            "tn": 12,
+            "accuracy": 0.5882,
+            "precision": 0.6154,
+            "recall": 0.4706,
+            "f1": 0.5333,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.5882,
+                "ci_low": 0.4118,
+                "ci_high": 0.7647,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.6154,
+                "ci_low": 0.3077,
+                "ci_high": 0.8889,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 0.4706,
+                "ci_low": 0.2308,
+                "ci_high": 0.7143,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.5333,
+                "ci_low": 0.2727,
+                "ci_high": 0.7273,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "linguistic-bias": {
+            "n": 38,
+            "tp": 8,
+            "fp": 10,
+            "fn": 11,
+            "tn": 9,
+            "accuracy": 0.4474,
+            "precision": 0.4444,
+            "recall": 0.4211,
+            "f1": 0.4324,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.4474,
+                "ci_low": 0.2895,
+                "ci_high": 0.6053,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.4444,
+                "ci_low": 0.2143,
+                "ci_high": 0.6667,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 0.4211,
+                "ci_low": 0.2105,
+                "ci_high": 0.6522,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.4324,
+                "ci_low": 0.2222,
+                "ci_high": 0.619,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "political-bias": {
+            "n": 24,
+            "tp": 3,
+            "fp": 4,
+            "fn": 9,
+            "tn": 8,
+            "accuracy": 0.4583,
+            "precision": 0.4286,
+            "recall": 0.25,
+            "f1": 0.3158,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.4583,
+                "ci_low": 0.25,
+                "ci_high": 0.6667,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.4286,
+                "ci_low": 0.0,
+                "ci_high": 0.8,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 0.25,
+                "ci_low": 0.0,
+                "ci_high": 0.5333,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.3158,
+                "ci_low": 0.0,
+                "ci_high": 0.56,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "racial-bias": {
+            "n": 24,
+            "tp": 4,
+            "fp": 6,
+            "fn": 8,
+            "tn": 6,
+            "accuracy": 0.4167,
+            "precision": 0.4,
+            "recall": 0.3333,
+            "f1": 0.3636,
+            "ci": {
+              "accuracy": {
+                "metric": "accuracy",
+                "point": 0.4167,
+                "ci_low": 0.2083,
+                "ci_high": 0.625,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "precision": {
+                "metric": "precision",
+                "point": 0.4,
+                "ci_low": 0.1111,
+                "ci_high": 0.7273,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "recall": {
+                "metric": "recall",
+                "point": 0.3333,
+                "ci_low": 0.0833,
+                "ci_high": 0.6364,
+                "n_boot": 2000,
+                "alpha": 0.05
+              },
+              "f1": {
+                "metric": "f1",
+                "point": 0.3636,
+                "ci_low": 0.1,
+                "ci_high": 0.6,
+                "n_boot": 2000,
+                "alpha": 0.05
+              }
+            }
+          },
+          "text-level-bias": {
+            "n": 16,
+            "note": "below_min_n (20)"
+          }
+        }
+      },
+      "elapsed_s": 0.0,
+      "per_article_s": 0.0,
+      "results_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\predictions\\random.jsonl"
+    }
+  }
+}

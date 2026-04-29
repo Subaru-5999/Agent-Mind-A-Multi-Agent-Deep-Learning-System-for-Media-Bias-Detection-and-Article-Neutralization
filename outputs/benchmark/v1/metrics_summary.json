@@ -1,0 +1,486 @@
+{
+  "benchmark_root": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1",
+  "n_bootstrap": 2000,
+  "methods": {
+    "majority": {
+      "n": 200,
+      "tp": 100,
+      "fp": 100,
+      "fn": 0,
+      "tn": 0,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.5,
+        "ci_low": 0.43,
+        "ci_high": 0.57,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5,
+        "ci_low": 0.43,
+        "ci_high": 0.57,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6667,
+        "ci_low": 0.6014,
+        "ci_high": 0.7261,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\majority_metrics.json"
+    },
+    "mapbd_v5": {
+      "n": 200,
+      "tp": 56,
+      "fp": 42,
+      "fn": 44,
+      "tn": 58,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.57,
+        "ci_low": 0.5,
+        "ci_high": 0.635,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5714,
+        "ci_low": 0.4667,
+        "ci_high": 0.6701,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.56,
+        "ci_low": 0.463,
+        "ci_high": 0.6552,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.5657,
+        "ci_low": 0.4787,
+        "ci_high": 0.6442,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_metrics.json"
+    },
+    "mapbd_v5_bt30_tierA": {
+      "n": 200,
+      "tp": 70,
+      "fp": 53,
+      "fn": 30,
+      "tn": 47,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.585,
+        "ci_low": 0.515,
+        "ci_high": 0.655,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5691,
+        "ci_low": 0.479,
+        "ci_high": 0.6529,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.7,
+        "ci_low": 0.6061,
+        "ci_high": 0.7907,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6278,
+        "ci_low": 0.5507,
+        "ci_high": 0.6968,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_bt30_tierA_metrics.json"
+    },
+    "mapbd_v5_bt40": {
+      "n": 200,
+      "tp": 83,
+      "fp": 57,
+      "fn": 17,
+      "tn": 43,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.63,
+        "ci_low": 0.56,
+        "ci_high": 0.695,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5929,
+        "ci_low": 0.5068,
+        "ci_high": 0.6741,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.83,
+        "ci_low": 0.75,
+        "ci_high": 0.8991,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6917,
+        "ci_low": 0.6154,
+        "ci_high": 0.7538,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_bt40_metrics.json"
+    },
+    "mapbd_v5_combined35_tierA": {
+      "n": 200,
+      "tp": 69,
+      "fp": 51,
+      "fn": 31,
+      "tn": 49,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.59,
+        "ci_low": 0.52,
+        "ci_high": 0.655,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.575,
+        "ci_low": 0.4831,
+        "ci_high": 0.661,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.69,
+        "ci_low": 0.596,
+        "ci_high": 0.7789,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6273,
+        "ci_low": 0.5481,
+        "ci_high": 0.6957,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_combined35_tierA_metrics.json"
+    },
+    "mapbd_v5_combined40": {
+      "n": 200,
+      "tp": 83,
+      "fp": 60,
+      "fn": 17,
+      "tn": 40,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.615,
+        "ci_low": 0.545,
+        "ci_high": 0.68,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5804,
+        "ci_low": 0.4964,
+        "ci_high": 0.6618,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.83,
+        "ci_low": 0.7525,
+        "ci_high": 0.899,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6831,
+        "ci_low": 0.6109,
+        "ci_high": 0.747,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_combined40_metrics.json"
+    },
+    "mapbd_v5_learned_loo": {
+      "n": 200,
+      "tp": 76,
+      "fp": 61,
+      "fn": 24,
+      "tn": 39,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.575,
+        "ci_low": 0.505,
+        "ci_high": 0.645,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5547,
+        "ci_low": 0.4715,
+        "ci_high": 0.6403,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.76,
+        "ci_low": 0.6733,
+        "ci_high": 0.8381,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6414,
+        "ci_low": 0.5652,
+        "ci_high": 0.7097,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_learned_loo_metrics.json"
+    },
+    "mapbd_v5_learned_loo_tierA": {
+      "n": 200,
+      "tp": 77,
+      "fp": 62,
+      "fn": 23,
+      "tn": 38,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.575,
+        "ci_low": 0.51,
+        "ci_high": 0.645,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.554,
+        "ci_low": 0.473,
+        "ci_high": 0.6383,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.77,
+        "ci_low": 0.6875,
+        "ci_high": 0.8491,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6444,
+        "ci_low": 0.5728,
+        "ci_high": 0.7124,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_learned_loo_tierA_metrics.json"
+    },
+    "mapbd_v5_lex40": {
+      "n": 200,
+      "tp": 83,
+      "fp": 57,
+      "fn": 17,
+      "tn": 43,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.63,
+        "ci_low": 0.56,
+        "ci_high": 0.695,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5929,
+        "ci_low": 0.5068,
+        "ci_high": 0.6741,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.83,
+        "ci_low": 0.75,
+        "ci_high": 0.8991,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6917,
+        "ci_low": 0.6154,
+        "ci_high": 0.7538,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_lex40_metrics.json"
+    },
+    "mapbd_v5_lex40_tierA": {
+      "n": 200,
+      "tp": 63,
+      "fp": 47,
+      "fn": 37,
+      "tn": 53,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.58,
+        "ci_low": 0.51,
+        "ci_high": 0.65,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5727,
+        "ci_low": 0.4737,
+        "ci_high": 0.6633,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.63,
+        "ci_low": 0.5341,
+        "ci_high": 0.7188,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.6,
+        "ci_low": 0.5158,
+        "ci_high": 0.6733,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_lex40_tierA_metrics.json"
+    },
+    "mapbd_v5_tierA": {
+      "n": 200,
+      "tp": 41,
+      "fp": 29,
+      "fn": 59,
+      "tn": 71,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.56,
+        "ci_low": 0.495,
+        "ci_high": 0.625,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5857,
+        "ci_low": 0.4658,
+        "ci_high": 0.6974,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.41,
+        "ci_low": 0.314,
+        "ci_high": 0.5096,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.4824,
+        "ci_low": 0.3822,
+        "ci_high": 0.5714,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\mapbd_v5_tierA_metrics.json"
+    },
+    "random": {
+      "n": 200,
+      "tp": 46,
+      "fp": 41,
+      "fn": 54,
+      "tn": 59,
+      "accuracy": {
+        "metric": "accuracy",
+        "point": 0.525,
+        "ci_low": 0.455,
+        "ci_high": 0.595,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "precision": {
+        "metric": "precision",
+        "point": 0.5287,
+        "ci_low": 0.4184,
+        "ci_high": 0.6322,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "recall": {
+        "metric": "recall",
+        "point": 0.46,
+        "ci_low": 0.3571,
+        "ci_high": 0.5567,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "f1": {
+        "metric": "f1",
+        "point": 0.492,
+        "ci_low": 0.3978,
+        "ci_high": 0.5756,
+        "n_boot": 2000,
+        "alpha": 0.05
+      },
+      "output_path": "E:\\all projects\\final_project_v5_fixed\\mapbd\\outputs\\benchmark\\v1\\metrics\\random_metrics.json"
+    }
+  }
+}

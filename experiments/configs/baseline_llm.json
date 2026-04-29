@@ -1,0 +1,12 @@
+{
+  "name":          "baseline_llm",
+  "description":   "Single-prompt LLM baseline — no multi-agent architecture",
+  "model":         "llama3.1:8b",
+  "debate_rounds": 0,
+  "retrieval":     false,
+  "agents":        ["bias"],
+  "use_debate":    false,
+  "use_verifier":  false,
+  "use_rewrite":   false,
+  "expected_accuracy": 0.73
+}

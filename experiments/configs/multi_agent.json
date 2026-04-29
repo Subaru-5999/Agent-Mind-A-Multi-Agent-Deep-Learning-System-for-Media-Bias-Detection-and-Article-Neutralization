@@ -1,0 +1,13 @@
+{
+  "name":          "multi_agent",
+  "description":   "Full multi-agent system — all components active",
+  "model":         "llama3.1:8b",
+  "debate_rounds": 3,
+  "retrieval":     true,
+  "agents":        ["bias", "evidence", "framing"],
+  "use_debate":    true,
+  "use_verifier":  true,
+  "use_rewrite":   true,
+  "shared_store":  true,
+  "expected_accuracy": 0.87
+}

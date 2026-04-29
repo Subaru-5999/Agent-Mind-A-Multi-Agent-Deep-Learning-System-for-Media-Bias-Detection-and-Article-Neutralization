@@ -1,0 +1,101 @@
+{
+  "bias_categories": {
+    "loaded_language": {
+      "definition": "Words or phrases with strong emotional connotations used to influence the reader's perception beyond what the facts warrant.",
+      "examples": ["radical policy", "extremist agenda", "disgraceful behaviour", "shameful act"],
+      "indicators": ["strong adjectives with negative connotation", "emotionally charged nouns", "hyperbolic adverbs"],
+      "severity": "high"
+    },
+    "false_balance": {
+      "definition": "Presenting two sides of an issue as equally valid when evidence strongly supports one side, creating a misleading sense of controversy.",
+      "examples": ["some scientists say the earth is flat", "both sides of the climate debate"],
+      "indicators": ["false equivalence between consensus and fringe", "manufactured controversy"],
+      "severity": "medium"
+    },
+    "cherry_picking": {
+      "definition": "Selective use of facts, quotes, or data that supports a predetermined conclusion while omitting contradictory evidence.",
+      "examples": ["citing only studies that support a position", "quoting out of context"],
+      "indicators": ["one-sided data presentation", "absence of counter-evidence", "selective statistics"],
+      "severity": "high"
+    },
+    "political_framing": {
+      "definition": "Presenting information in a way that favors a particular political ideology or party through selective emphasis and word choice.",
+      "examples": ["illegal aliens vs undocumented immigrants", "pro-life vs anti-abortion"],
+      "indicators": ["ideologically loaded terminology", "one-sided sourcing", "selective policy framing"],
+      "severity": "high"
+    },
+    "dog_whistle": {
+      "definition": "Language that appears neutral to the general public but carries a specific coded meaning understood by a target audience.",
+      "examples": ["urban crime", "traditional values", "globalist agenda"],
+      "indicators": ["coded racial or political language", "historically charged terms", "in-group signaling"],
+      "severity": "high"
+    },
+    "scapegoating": {
+      "definition": "Blaming a specific group, person, or entity for complex problems to deflect from systemic causes.",
+      "examples": ["immigrants are responsible for unemployment", "welfare recipients causing budget deficits"],
+      "indicators": ["attribution of complex problems to single group", "dehumanizing language toward a group"],
+      "severity": "high"
+    },
+    "framing_bias": {
+      "definition": "The way information is presented influences how audiences interpret it, including what is emphasized, minimized, or omitted.",
+      "examples": ["framing protests as riots", "framing tax cuts as giveaways"],
+      "indicators": ["selective emphasis", "narrative framing favoring one perspective", "agenda-setting language"],
+      "severity": "medium"
+    },
+    "unsupported_claim": {
+      "definition": "Assertions presented as fact without adequate evidence, attribution, or sourcing.",
+      "examples": ["everyone knows that", "it is widely believed that", "studies show (without citation)"],
+      "indicators": ["unattributed statistics", "vague sourcing", "universal claims without evidence"],
+      "severity": "medium"
+    },
+    "biased_language": {
+      "definition": "Language that reflects or reinforces prejudice, stereotypes, or unfair generalizations about groups.",
+      "examples": ["welfare queen", "illegal alien", "thug"],
+      "indicators": ["stereotype-reinforcing terms", "derogatory group labels", "pejorative nicknames"],
+      "severity": "high"
+    },
+    "selective_presentation": {
+      "definition": "Choosing what information to include or exclude in a way that creates a distorted picture of reality.",
+      "examples": ["reporting only crime statistics for one demographic", "omitting context from quotes"],
+      "indicators": ["missing context", "incomplete comparisons", "one-sided sourcing"],
+      "severity": "medium"
+    }
+  },
+  "detection_rules": {
+    "span_detection_guidelines": [
+      "Extract the exact text span that contains the biased language",
+      "Include surrounding context (minimum 3 words on each side)",
+      "Record character-level start and end positions",
+      "Avoid overlapping spans for the same bias instance"
+    ],
+    "confidence_thresholds": {
+      "high_confidence": 0.75,
+      "medium_confidence": 0.50,
+      "low_confidence": 0.30
+    },
+    "neutral_indicators": [
+      "factual reporting with attribution",
+      "balanced sourcing from multiple perspectives",
+      "neutral descriptive language",
+      "data-driven claims with verifiable sources"
+    ]
+  },
+  "mbib_alignment": {
+    "biased_language": ["loaded_language", "biased_language", "dog_whistle", "scapegoating"],
+    "framing_bias": ["political_framing", "framing_bias", "false_balance"],
+    "unsupported_claim": ["unsupported_claim"],
+    "selective_presentation": ["cherry_picking", "selective_presentation"]
+  },
+  "rewrite_guidelines": {
+    "loaded_language": "Replace emotionally charged words with neutral equivalents",
+    "false_balance": "Clearly indicate the weight of evidence on each side",
+    "cherry_picking": "Include relevant counter-evidence or note the selective nature",
+    "political_framing": "Use neutral, widely-accepted terminology",
+    "dog_whistle": "Replace coded language with direct, literal description",
+    "scapegoating": "Present systemic context and avoid single-group attribution",
+    "framing_bias": "Reframe to include multiple perspectives",
+    "unsupported_claim": "Add attribution or qualify claims with appropriate uncertainty",
+    "biased_language": "Replace with neutral, dignified terminology",
+    "selective_presentation": "Add missing context or note what is not covered"
+  }
+}

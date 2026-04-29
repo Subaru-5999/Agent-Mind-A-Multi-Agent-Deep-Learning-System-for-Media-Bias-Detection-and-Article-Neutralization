@@ -1,0 +1,12 @@
+{
+  "name":          "no_retrieval",
+  "description":   "Ablation — multi-agent without knowledge retrieval",
+  "model":         "llama3.1:8b",
+  "debate_rounds": 3,
+  "retrieval":     false,
+  "agents":        ["bias", "evidence", "framing"],
+  "use_debate":    true,
+  "use_verifier":  true,
+  "use_rewrite":   true,
+  "expected_accuracy": 0.85
+}
